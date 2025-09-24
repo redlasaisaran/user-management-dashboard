@@ -9,7 +9,7 @@ export default function Pagination({ total, perPage, currentPage, onPageChange, 
     <div className="d-flex align-items-center justify-content-between mt-3">
       <div>
         <select className="form-select" style={{width:120}} value={perPage} onChange={e => onPerPageChange(Number(e.target.value))}>
-          {[10,25,50,100].map(n => <option key={n} value={n}>{n}</option>)}
+          {[5,10,25,50,100].map(n => <option key={n} value={n}>{n}</option>)}
         </select>
       </div>
 
